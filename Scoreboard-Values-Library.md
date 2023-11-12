@@ -11,7 +11,7 @@ The Scoreboard Values Library can be very useful when using the `scoreboard play
 - Set that "player"'s score to the number that you want to add to the score in question
 - Run these commands
    - `scoreboard objectives add ThisIsAScoreboard dummy`
-   - `scoreboard players set NotARealPlayer ThisIsAScoreboard 5
+   - `scoreboard players set NotARealPlayer ThisIsAScoreboard 5`
    - `scoreboard players PlayerUsername ScoreboardName += NotARealPlayer ThisIsAScoreboard`
 
 But, using this data pack, all you'd need to do would be
