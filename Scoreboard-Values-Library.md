@@ -19,3 +19,5 @@ But, using this data pack, all you'd need to do would be
 - Run the command `scoreboard players PlayerUsername ScoreboardName += 5 svl_value`
 
 Yes, it's that easy!
+
+This is also useful for commands such as `execute if score PlayerUsername ScoreboardName > 10 svl_value`. Without this data pack, making that command work would require additional set up on your end.
