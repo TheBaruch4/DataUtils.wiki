@@ -1,7 +1,7 @@
 The Scoreboard Values Library is a very simple part of this data pack, yet it can make life a lot easier when you're doing math and comparisons with scoreboards.
 
 ## What is it?
-The Scoreboard Values Library will automatically create a scoreboard objective called "svl_value". Within this scoreboard objective, 1000 "players" are created automatically, with their scores matching their names. For example, the player "1" has a score of "1". The player "2" has a score of "2". The player "483" has a score of "483". This continues up to player "1000" having a score of "1000".
+The Scoreboard Values Library will automatically create a scoreboard objective called "svl_value". Within this scoreboard objective, 1000 "players" are created automatically, with their scores matching their names. For example, the player "1" has a score of "1". The player "2" has a score of "2". The player "483" has a score of "483". This continues up to player "1000" having a score of "1000". As of release 0.1.0 and later, all integers from -1000 to 1000 are supported by this feature.
 
 ## So why is this useful?
 
