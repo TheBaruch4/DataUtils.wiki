@@ -5,17 +5,17 @@ The Scoreboard Values Library will automatically create a scoreboard objective c
 
 ## So why is this useful?
 
-The Scoreboard Values Library can be very useful when using the `scoreboard players operations` command. Normally, if you wanted to add "5" to the score of "PlayerUsername", you'd have to do something like this:
+Scoreboard Values Library can be very useful when using the `scoreboard players operations` command. Normally, if you wanted to multiply the score of "PlayerUsername" by 5, you'd have to do something like this:
 
 - Create a "player" on a scoreboard somewhere (in this example, "NotARealPlayer")
-- Set that "player"'s score to the number that you want to add to the score in question
+- Set that "player"'s score to `5` (or whatever you want to multiple the score by)
 - Run these commands
    - `scoreboard objectives add ThisIsAScoreboard dummy`
    - `scoreboard players set NotARealPlayer ThisIsAScoreboard 5`
-   - `scoreboard players PlayerUsername ScoreboardName += NotARealPlayer ThisIsAScoreboard`
+   - `scoreboard players PlayerUsername ScoreboardName x= NotARealPlayer ThisIsAScoreboard`
 
-But, using this data pack, all you'd need to do would be
+But, using this data pack, all you'd need to do would be:
 
-- Run the command `scoreboard players PlayerUsername ScoreboardName += 5 svl_value`
+- Run the command `scoreboard players PlayerUsername ScoreboardName x= 5 svl_value`
 
 Yes, it's that easy!
