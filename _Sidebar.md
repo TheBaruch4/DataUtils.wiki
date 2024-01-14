@@ -1,1 +1,1 @@
-https://modrinth.com/datapack/data-utils
+[Modrinth - DataUtils](https://modrinth.com/datapack/data-utils)
