@@ -1,16 +1,16 @@
 Entity Positioning System (referred to as `eps` henceforth) is (as of 0.1.0 [release]) a system to help data pack developers track entity's locations. It creates 9 scoreboard objectives that are updated every tick (**if you enable it. See "enabling and disabling" below for more info**). These scoreboard objectives are:
 
-`x_eps_entity dummy`
-`y_eps_entity dummy`
-`z_eps_entity dummy`
+`x_eps_entity`
+`y_eps_entity`
+`z_eps_entity`
 
-`x_eps_player dummy`
-`y_eps_player dummy`
-`z_eps_player dummy`
+`x_eps_player`
+`y_eps_player`
+`z_eps_player`
 
-`x_eps_all dummy`
-`y_eps_all dummy`
-`z_eps_all dummy`
+`x_eps_all`
+`y_eps_all`
+`z_eps_all`
 
 What a scoreboard objective does is fairly clear from its name.
 
