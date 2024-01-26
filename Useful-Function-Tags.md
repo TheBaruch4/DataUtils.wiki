@@ -38,6 +38,9 @@ Because of this, the `ufti:19t` tag will cause functions tagged with it to run e
 
 In order to add functions in your data pack to a uft tag, do the following:
 
+[This](https://github.com/TheBaruch4/DataUtils-UFT-Example) has files you can download to skip the following steps! Simply download the latest zip and copy the `ufti` folder inside of it into the `data` folder of your data pack! You can then delete any/all of the tags that you don't need!
+
+
 * Create a new namespace (folder within the `data` folder) in your data pack called `ufti`
   * Within that folder, create a folder called `tags`
   * Within that folder, create a folder called `functions`
