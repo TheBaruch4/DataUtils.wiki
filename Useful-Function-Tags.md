@@ -24,7 +24,7 @@ The currently available tags are as follows:
 `ufti:19t`
 `ufti:20t`
 
-The number before the `t` indicated how many ticks should be in between ticks where functions under the tag are run.
+The number before the `t` indicates how many ticks should be in between ticks where functions under the tag are run.
 
 ## How It Works
 
