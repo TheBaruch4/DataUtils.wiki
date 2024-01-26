@@ -28,7 +28,7 @@ The number before the `t` indicated how many ticks should be in between ticks wh
 
 ## How It Works
 
-For example, tagging a function under the `ufti:2t` will wait **2 ticks** between running those functions. The functions would be run on the following ticks within `code`.
+For example, tagging a function under the `ufti:2t` will wait **2 ticks** between running those functions. The functions would be run on the following ticks within `code blocks`.
 
 `tick #1` tick #2 tick #3 `tick #4` tick #5 tick #6 `tick #7`
 
