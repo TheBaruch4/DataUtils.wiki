@@ -32,6 +32,8 @@ For example, tagging a function under the `ufti:2t` will wait **2 ticks** betwee
 
 `tick #1` tick #2 tick #3 `tick #4` tick #5 tick #6 `tick #7`
 
+Because of this, the `ufti:19t` tag will cause functions tagged with it to run every twentieth tick (every second).
+
 ## How To Use It?
 
 In order to add functions in your data pack to a uft tag, do the following:
