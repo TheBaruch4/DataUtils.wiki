@@ -8,11 +8,62 @@ The currently available tags are as follows:
 `ufti:3t`
 `ufti:4t`
 `ufti:5t`
+`ufti:6t`
+`ufti:7t`
+`ufti:8t`
+`ufti:9t`
+`ufti:10t`
+`ufti:11t`
+`ufti:12t`
+`ufti:13t`
+`ufti:14t`
+`ufti:15t`
+`ufti:16t`
+`ufti:17t`
+`ufti:18t`
+`ufti:19t`
+`ufti:20t`
 
 The number before the `t` indicated how many ticks should be in between ticks where functions under the tag are run.
+
+## How It Works
 
 For example, tagging a function under the `ufti:2t` will wait **2 ticks** between running those functions. The functions would be run on the following ticks within `code`.
 
 `tick #1` tick #2 tick #3 `tick #4` tick #5 tick #6 `tick #7`
 
-## THIS PAGE IS STILL BEING CREATED. PROPER DOCUMENTATION FOR UFT COMING VERY SOON
+## How To Use It?
+
+In order to add functions in your data pack to a uft tag, do the following:
+
+* Create a new namespace (folder within the `data` folder) in your data pack called `ufti`
+  * Within that folder, create a folder called `tags`
+  * Within that folder, create a folder called `functions`
+  * The file structure should be `data > ufti > tags > functions`
+* Within the `functions` folder, create a json file for each tag you want to add
+  * The name of the file should be `xt.json`
+    * Replace the `x` with the delay you want
+    * See "How It Works" for some info on this
+  * The contents of this file should be as follows:
+
+```
+{
+    "values": [
+        "namespace:function"
+    ]
+}
+```
+
+  * Simply replace `namespace:function` with the namespace and function in your data pack that you want
+
+If you add multiple functions to a single tag, remember to add commas after each line that isn't the final value
+
+```
+{
+    "values": [
+        "namespace:function",
+        "namespace:function",
+        "namespace:function"
+    ]
+}
+```
