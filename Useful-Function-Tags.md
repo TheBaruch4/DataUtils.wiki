@@ -34,9 +34,9 @@ For example, tagging a function under the `ufti:2t` will wait **2 ticks** betwee
 
 Because of this, the `ufti:19t` tag will cause functions tagged with it to run every twentieth tick (every second).
 
-#### Please remember that you need to actually have Data Utils installed on your world for this to work. You're just deciding what functions you want to be run at certain times. The actual processing of everything is handled by the DataUtils data pack.
-
 ## How To Use It?
+
+#### Please remember that you need to actually have Data Utils installed on your world for this to work. You're just deciding what functions you want to be run at certain times. The actual processing of everything is handled by the DataUtils data pack.
 
 In order to add functions in your data pack to a uft tag, do the following:
 
