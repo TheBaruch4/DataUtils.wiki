@@ -38,8 +38,35 @@ Because of this, the `ufti:19t` tag will cause functions tagged with it to run e
 
 In order to add functions in your data pack to a uft tag, do the following:
 
-[This](https://github.com/TheBaruch4/DataUtils-UFT-Example) has files you can download to skip the following steps! Simply download the latest zip and copy the `ufti` folder inside of it into the `data` folder of your data pack! You can then delete any/all of the tags that you don't need!
+### Method 1:
 
+[This](https://github.com/TheBaruch4/DataUtils-UFT-Example) has files you can download to make this process easier. Simply download the latest zip and copy the `ufti` folder inside of it into the `data` folder of your data pack! You can then delete any/all of the tags that you don't need, or keep them if you feel like it!
+
+The contents of each json file will be:
+
+```
+{
+    "values": [
+        "namespace:function"
+    ]
+}
+```
+
+Simply replace `namespace:function` with the namespace and function in your data pack that you want
+
+If you add multiple functions to a single tag, remember to add commas after each line that isn't the final value
+
+```
+{
+    "values": [
+        "namespace:function",
+        "namespace:function",
+        "namespace:function"
+    ]
+}
+```
+
+### Method 2: (For those who like to make things difficult)
 
 * Create a new namespace (folder within the `data` folder) in your data pack called `ufti`
   * Within that folder, create a folder called `tags`
