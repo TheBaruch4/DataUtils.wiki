@@ -40,7 +40,7 @@ Functions under the `ufti:0t` tag will be run every tick. It is effectively the 
 
 #### Please remember that you need to actually have Data Utils installed on your world for this to work. You're just deciding what functions you want to be run at certain times. The actual processing of everything is handled by the DataUtils data pack.
 
-#### If you'd like, I can add your function into a special tag in the official data pack that will run it just as if you put it in your pack yourself, and won't interfere with other packs trying to use DataUtils uft. Just ask me on my [discord server](https://discord.gg/TkFb7V8Bya)
+#### If you'd like, I can add your function into a special tag in the official data pack that will run it just as if you put it in your pack yourself, and won't interfere with other packs trying to use DataUtils uft. Just ask me on my [discord server](https://discord.gg/TkFb7V8Bya). You must be able to prove that you own/develop the data pack that uses the requested namespace and function.
 
 If you'd like to tag the functions in your data pack, do one of the following:
 
