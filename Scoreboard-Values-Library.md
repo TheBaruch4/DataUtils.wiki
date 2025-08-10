@@ -8,7 +8,7 @@ The Scoreboard Values Library will automatically create a scoreboard objective c
 Scoreboard Values Library can be very useful when using the `scoreboard players operations` command. Normally, if you wanted to multiply the score of "PlayerUsername" by 5, you'd have to do something like this:
 
 - Create a "player" on a scoreboard somewhere (in this example, "NotARealPlayer")
-- Set that "player"'s score to `5` (or whatever you want to multiple the score by)
+- Set that "player"'s score to `5` (or whatever you want to multiply the score by)
 - Run these commands
    - `scoreboard objectives add ThisIsAScoreboard dummy`
    - `scoreboard players set NotARealPlayer ThisIsAScoreboard 5`
