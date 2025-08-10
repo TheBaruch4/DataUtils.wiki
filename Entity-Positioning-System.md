@@ -22,7 +22,7 @@ What a scoreboard objective does is fairly clear from its name.
 
 `all` - Every entity in the world, players and non-players
 
-For example, the objective `scoreboard objectives add x_eps_entity dummy` contains the current `x` position for **every entity that is not a player.**
+For example, the objective `x_eps_entity` contains the current `x` position for **every entity that is not a player.**
 
 # Enabling the feature
 
