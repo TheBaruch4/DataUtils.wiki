@@ -28,7 +28,7 @@ For example, the objective `x_eps_entity` contains the current `x` position for 
 
 _**This is very important to read**_
 
-By default, eps is not enabled in DataUtils and will not function. The scoreboard objectives will exist regardless, but they will not update unless the module is enabled. Luckily for you, enabling eps is very easy. All you have to do it run the command `function eps:dev_cmds/enable` to enable it. The command `function eps:dev_cmds/disable` will disable it. 
+By default, eps is not enabled in DataUtils and will not function. The scoreboard objectives will exist regardless, but they will not update unless the module is enabled. Luckily for you, enabling eps is very easy. All you have to do it run the command `function eps:dev_cmds/enable` to enable it. The command `function eps:dev_cmds/disable` will disable it. **If your datapack relies on eps, I'd recommend running the function first thing in a function tagged `#minecraft:load` so it will always be enabled.**
 
 ## Why?
 
