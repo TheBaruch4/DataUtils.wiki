@@ -72,13 +72,13 @@ If you add multiple functions to a single tag, remember to add commas after each
 }
 ```
 
-### Method 2: (For those who like to make things difficult)
+### Method 2: (Manual)
 
 * Create a new namespace (folder within the `data` folder) in your data pack called `ufti`
   * Within that folder, create a folder called `tags`
-  * Within that folder, create a folder called `functions`
-  * The file structure should be `data > ufti > tags > functions`
-* Within the `functions` folder, create a json file for each tag you want to add
+  * Within that folder, create a folder called `function`
+  * The file structure should be `data > ufti > tags > function`
+* Within the `function` folder, create a json file for each tag you want to add
   * The name of the file should be `xt.json`
     * Replace the `x` with the delay you want
     * See "How It Works" for some info on this
@@ -105,3 +105,7 @@ If you add multiple functions to a single tag, remember to add commas after each
     ]
 }
 ```
+
+#### FOR PRE-1.21 PACKS ONLY:
+
+Instead of calling the function folder `function`, you must call it `functions`. For 1.21 and later, it should remain `function`
